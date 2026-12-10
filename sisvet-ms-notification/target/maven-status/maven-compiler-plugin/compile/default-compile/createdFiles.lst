@@ -1,9 +1,0 @@
-com\donkan\sisvetclinic\modules\notification\service\dto\response\NotificationResult.class
-com\donkan\sisvetclinic\modules\notification\service\dto\request\NotificationRequest.class
-com\donkan\sisvetclinic\modules\notification\service\port\out\RecipientDirectoryPort.class
-com\donkan\sisvetclinic\modules\notification\infrastructure\input\rest\NotificationController.class
-com\donkan\sisvetclinic\modules\notification\service\port\in\NotificationUseCase.class
-com\donkan\sisvetclinic\modules\notification\service\implementation\NotificationService.class
-com\donkan\sisvetclinic\modules\notification\infrastructure\output\persistence\SqlRecipientDirectoryAdapter.class
-com\donkan\sisvetclinic\modules\notification\SisvetNotificationApplication.class
-com\donkan\sisvetclinic\modules\notification\service\port\out\RecipientDirectoryPort$RecipientContact.class
