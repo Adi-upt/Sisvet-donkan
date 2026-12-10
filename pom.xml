@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.1.2</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.donkan</groupId>
+    <artifactId>sisvet-clinic</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>SISVET-CLINIC Parent</name>
+    <description>Plataforma multi-módulo SISVET-CLINIC en transición a microservicios</description>
+
+    <properties>
+        <java.version>21</java.version>
+    </properties>
+
+    <modules>
+        <module>sisvet-common-security</module>
+        <module>sisvet-ms-notification</module>
+        <module>sisvet-ms-payment</module>
+        <module>sisvet-ms-finance</module>
+        <module>sisvet-ms-clinical</module>
+        <module>sisvet-ms-commercial</module>
+        <module>sisvet-ms-assistant</module>
+        <module>sisvet-gateway</module>
+    </modules>
+
+</project>

@@ -1,0 +1,8 @@
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\infrastructure\input\rest\NotificationController.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\infrastructure\output\persistence\SqlRecipientDirectoryAdapter.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\service\dto\request\NotificationRequest.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\service\dto\response\NotificationResult.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\service\implementation\NotificationService.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\service\port\in\NotificationUseCase.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\service\port\out\RecipientDirectoryPort.java
+C:\Users\Matteo\Documents\NetBeansProjects\sisvet-clinic\sisvet-ms-notification\src\main\java\com\donkan\sisvetclinic\modules\notification\SisvetNotificationApplication.java
